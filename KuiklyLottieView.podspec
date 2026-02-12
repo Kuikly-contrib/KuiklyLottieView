@@ -5,11 +5,11 @@ Pod::Spec.new do |spec|
   spec.description      = <<-DESC
                         -KuiklyLottieView is a iOS native component of KuiklyLottieView
                         DESC
-  spec.homepage         = "https://github.com/wwwcg/KuiklyLottie"
+  spec.homepage         = "https://github.com/Kuikly-contrib/KuiklyLottie"
   spec.license          = { :type => "Apache-2.0", :file => "LICENSE" }
   spec.author           = { "wwwcg" => "isarraypro@gmail.com", "walkman707" => "" }
   spec.ios.deployment_target = '12.0'
-  spec.source           = { :git => "https://github.com/wwwcg/KuiklyLottie.git", :tag => "#{spec.version}" }
+  spec.source           = { :git => "https://github.com/Kuikly-contrib/KuiklyLottieView.git", :tag => "#{spec.version}" }
   spec.dependency 'OpenKuiklyIOSRender'
   spec.dependency 'lottie-ios'
   spec.requires_arc     = true
