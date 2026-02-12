@@ -1,6 +1,6 @@
 
 #import "KTLottieView.h"
-#import <kLottieViewIOS/kLottieViewIOS-Swift.h>
+#import <KuiklyLottieView/KuiklyLottieView-Swift.h>
 
 @interface KTLottieView ()
 
