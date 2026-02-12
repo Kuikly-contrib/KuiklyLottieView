@@ -98,9 +98,9 @@ dependencies {
 1. 添加依赖
 
 ```script
-pod 'kLottieViewIOS'
+pod 'KuiklyLottieView'
 ```
-2. 注册kLottieViewIOS到Kuikly中
+2. 注册KuiklyLottieView到Kuikly中
 
    iOS侧的kuikly组件是通过运行时暴露给Kuikly侧，因此无需手动注册
 
@@ -146,7 +146,7 @@ export class KuiklyViewDelegate extends IKuiklyViewDelegate {
 ├── kLottieView  # kLottieView跨端Kuikly侧实现
 ├── kLottieViewAndroid # Android侧原生kLottieViewAndroid，暴露给Kuikly侧
 ├── kLottieViewIOS # iOS侧原生kLottieViewIOS，暴露给Kuikly侧
-├── kLottieViewIOS.podspec
+├── KuiklyLottieView.podspec
 ├── kLottieViewOhos # Ohos侧原生kLottieViewOhos，暴露给Kuikly侧
 ├── local.properties
 ├── miniApp
@@ -235,13 +235,13 @@ publishing {
    artifact("$buildDir/outputs/aar/kLottieViewAndroid-release.aar")
 5. 运行kLottieViewAndroid模块的 publish 任务
 
-#### kLottieViewIOS模块发布
+#### KuiklyLottieView（iOS）模块发布
 1. 配置发布版本
 
-   修改kLottieViewIOS.podspec spec.version版本
+   修改KuiklyLottieView.podspec spec.version版本
 2. 运行发布脚本
 
-   pod trunk push kLottieViewIOS.podspec
+   pod trunk push KuiklyLottieView.podspec
 
 #### kLottieViewOhos模块发布
 1. 配置发布版本
